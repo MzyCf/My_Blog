@@ -37,7 +37,7 @@ code_blocks:
   theme: light
   macStyle: false
   # Code block height limit (unit: px)
-  height_limit: false
+  height_limit: 300
   word_wrap: false
 
   # Toolbar
@@ -61,10 +61,10 @@ social:
 # Image Settings
 # --------------------------------------
 
-favicon: /img/favicon.png
+favicon: https://lstyimgbed.cn/Icon/fv542-wndck-001.ico
 
 avatar:
-  img: /img/Murasame-icon.png
+  img: https://lstyimgbed.cn/Icon/transparent_100x100.png
   effect: false
 
 # Disable all banner images
@@ -104,7 +104,7 @@ footer_img: false
 
 # Website Background
 # Can set it to color or image url
-background: /img/taohua.jpg
+background: /img/Luo-8th.png
 
 cover:
   # Disable the cover or not
@@ -304,7 +304,7 @@ aside:
       link: https://github.com/MzyCf
   card_announcement:
     enable: true
-    content: This is my Blog
+    content: 本站于2025/07/24正式拥有自己的域名啦8(*°▽°*) <div class="color-66ccff">https://luoshuitianyi.love</div>
   card_recent_post:
     enable: true
     # If set 0 will show all
@@ -461,7 +461,7 @@ busuanzi:
 math:
   # Choose: mathjax, katex
   # Leave it empty if you don't need math
-  use:
+  use: mathjax
   per_page: true
   hide_scrollbar: false
 
@@ -809,7 +809,7 @@ beautify:
   # Specify the field to beautify (site or post)
   field: post
   # Specify the icon to be used as a prefix for the title, such as '\f0c1'
-  title_prefix_icon: '\f0c1'
+  title_prefix_icon: '\f863'
   # Specify the color of the title prefix icon, such as '#F47466'
   title_prefix_icon_color: '#F47466'
 
@@ -913,7 +913,7 @@ lightbox: fancybox
 
 # Series
 series:
-  enable: false
+  enable: true
   # Order by title or date
   orderBy: 'title'
   # Sort of order. 1, asc for ascending; -1, desc for descending
@@ -1046,21 +1046,25 @@ inject:
   head:
     - <link rel="stylesheet" href="/css/custom.css" media="defer" onload="this.media='all'">
     - <link rel="stylesheet" href="/css/universe.css">
-    # - <link rel="stylesheet" href="/xxx.css">
-    - <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/element-ui@2.15.6/lib/theme-chalk/index.css">
+    - <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/element-ui/2.15.6/theme-chalk/index.min.css">
   bottom:
     - <canvas id="universe"></canvas>
     - <script defer src="/js/universe.js"></script>
-    - <script async src="//npm.elemecdn.com/pace-js@1.2.4/pace.min.js"></script>
-    - <script src="https://cdn.jsdelivr.net/npm/vue@2.6.14/dist/vue.min.js"></script>
-    - <script src="https://cdn.jsdelivr.net/npm/element-ui@2.15.6/lib/index.js"></script>
+    - <script async src="https://cdn.bootcdn.net/ajax/libs/pace/1.2.4/pace.min.js"></script>
+    - <script src="https://cdn.bootcdn.net/ajax/libs/vue/2.6.14/vue.min.js"></script>
+    - <script src="https://cdn.bootcdn.net/ajax/libs/element-ui/2.15.6/index.min.js"></script>
     - <script defer src="/js/notification.js"></script>
-    - <script defer src="/js/test-notification.js"></script> # 测试文件
+    - <script defer src="/js/test-notification.js"></script>
     - <script src="/js/sun_moon.js" async></script>
-    - <script defer type="text/javascript" src="https://cdn1.tianli0.top/npm/sweetalert2@8.19.0/dist/sweetalert2.all.js"></script> # 节日弹窗依赖
-    - <script defer src="/js/lunar.js"></script> # 农历计算
-    - <script defer src="/js/day.js"></script> # 节日弹窗
-    # - <script src="xxxx"></script>
+    - <script defer src="https://cdn.bootcdn.net/ajax/libs/limonte-sweetalert2/8.19.0/sweetalert2.all.min.js"></script>
+    - <script defer src="/js/lunar.js"></script>
+    - <script defer src="/js/day.js"></script>
+    - <script defer src="/js/randomdoc.js"></script>
+    - <script src="https://cdn.bootcdn.net/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    - <script type="text/javascript" src="/js/rightmenu.js"></script>
+    - <script defer src="/js/runtime.js"></script>
+
+
 
 # CDN Settings
 # Don't modify the following settings unless you know how they work
@@ -1082,10 +1086,10 @@ CDN:
   option:
     # abcjs_basic_js:
     # activate_power_mode:
-    # algolia_js:
-    # algolia_search:
-    # aplayer_css:
-    # aplayer_js:
+    # algolia_js: https://cdn1.tianli0.top/npm/js-heo@1.0.11/algolia/algolia.js
+    # algolia_search: https://lf6-cdn-tos.bytecdntp.com/cdn/expire-1-M/instantsearch.js/2.10.5/instantsearch.min.js
+    # aplayer_css: https://lf6-cdn-tos.bytecdntp.com/cdn/expire-1-M/aplayer/1.10.1/APlayer.min.css
+    # aplayer_js: https://lf6-cdn-tos.bytecdntp.com/cdn/expire-1-M/aplayer/1.10.1/APlayer.min.js
     # artalk_css:
     # artalk_js:
     # blueimp_md5:
@@ -1096,45 +1100,45 @@ CDN:
     # chartjs:
     # click_heart:
     # clickShowText:
-    # disqusjs:
-    # disqusjs_css:
+    # disqusjs: https://lf3-cdn-tos.bytecdntp.com/cdn/expire-1-M/disqusjs/1.3.0/disqus.js
+    # disqusjs_css: https://lf6-cdn-tos.bytecdntp.com/cdn/expire-1-M/disqusjs/1.3.0/disqusjs.css
     # docsearch_css:
     # docsearch_js:
     # egjs_infinitegrid:
-    # fancybox:
-    # fancybox_css:
+    # fancybox: https://lf6-cdn-tos.bytecdntp.com/cdn/expire-1-M/fancybox/3.5.7/jquery.fancybox.min.js
+    # fancybox_css: https://lf3-cdn-tos.bytecdntp.com/cdn/expire-1-M/fancybox/3.5.7/jquery.fancybox.min.css
     # fireworks:
-    # fontawesome:
-    # gitalk:
-    # gitalk_css:
+    fontawesome: https://cdn.bootcdn.net/ajax/libs/font-awesome/6.7.2/css/all.min.css
+    # gitalk: https://lf6-cdn-tos.bytecdntp.com/cdn/expire-1-M/gitalk/1.7.2/gitalk.min.js
+    # gitalk_css: https://lf6-cdn-tos.bytecdntp.com/cdn/expire-1-M/gitalk/1.7.2/gitalk.min.css
     # giscus:
-    # instantpage:
+    # instantpage: https://lf3-cdn-tos.bytecdntp.com/cdn/expire-1-M/instant.page/5.1.0/instantpage.min.js
     # instantsearch:
     # katex:
     # katex_copytex:
-    # lazyload:
+    # lazyload: https://lf3-cdn-tos.bytecdntp.com/cdn/expire-1-M/vanilla-lazyload/17.3.1/lazyload.iife.min.js
     # local_search:
     # main:
     # main_css:
     # mathjax:
-    # medium_zoom:
+    # medium_zoom: https://lf6-cdn-tos.bytecdntp.com/cdn/expire-1-M/medium-zoom/1.0.6/medium-zoom.min.js
     # mermaid:
-    # meting_js:
-    # prismjs_autoloader:
-    # prismjs_js:
-    # prismjs_lineNumber_js:
-    # pjax:
-    # sharejs:
-    # sharejs_css:
-    # snackbar:
-    # snackbar_css:
-    # translate:
+    # meting_js: https://cdn1.tianli0.top/npm/js-heo@1.0.12/metingjs/Meting.min.js
+    # prismjs_autoloader: https://cdn1.tianli0.top/npm/prismjs/plugins/autoloader/prism-autoloader.min.js
+    # prismjs_js: https://cdn1.tianli0.top/npm/prismjs@1.1.0/prism.js
+    # prismjs_lineNumber_js: https://cdn1.tianli0.top/npm/prismjs/plugins/line-numbers/prism-line-numbers.min.js
+    # pjax: https://lib.baomitu.com/pjax/0.2.8/pjax.min.js
+    # sharejs: https://lib.baomitu.com/social-share.js/1.0.16/js/social-share.min.js
+    # sharejs_css: https://lib.baomitu.com/social-share.js/1.0.16/css/share.min.css
+    # snackbar: https://lf6-cdn-tos.bytecdntp.com/cdn/expire-1-M/node-snackbar/0.1.16/snackbar.min.js
+    # snackbar_css: https://lf3-cdn-tos.bytecdntp.com/cdn/expire-1-M/node-snackbar/0.1.16/snackbar.min.css
+    # translate: https://cdn1.tianli0.top/npm/js-heo@1.0.6/translate/tw_cn.js
     # twikoo:
-    # typed:
+    # typed: https://lf9-cdn-tos.bytecdntp.com/cdn/expire-1-M/typed.js/2.0.12/typed.min.js
     # utils:
-    # valine:
+    # valine: https://lf3-cdn-tos.bytecdntp.com/cdn/expire-1-M/valine/1.4.16/Valine.min.js
     # waline_css:
-    # waline_js:
+    # waline_js: https://lf3-cdn-tos.bytecdntp.com/cdn/expire-1-M/waline/1.5.4/Waline.min.js
 
 # 主页卡片样式
 # Docs: https://akilar.top/posts/d6b69c49/

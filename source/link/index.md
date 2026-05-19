@@ -15,6 +15,18 @@ type: 'link'
       link: https://c13arl0ve7.github.io/
       avatar: https://c13arl0ve7.github.io/img/butterfly-icon.png
       descr: 显然傲哥知道你们想看什么
+    - name: 等安好
+      link: https://czhuyan7.github.io/
+      avatar: https://lstyimgbed.cn/Icon/头像-czhuyan.jpg
+      descr: 显然傲哥知道你们想看什么
+    - name: 籼泽
+      link: https://xianze1226.github.io/
+      avatar: https://lstyimgbed.cn/Icon/头像-xuzecheng.jpg
+      descr: 此后如竟没有炬火，我便是唯一的光
+    - name: 北京小屁孩
+      link: http://blog.lihaolin2006.top/
+      avatar: https://lstyimgbed.cn/Icon/头像-lihaolin.jpg
+      descr: 这里是北京小屁孩的小站，我将在这里分享我的生活
 
 - class_name: 网站
   class_desc: 值得推荐的网站
