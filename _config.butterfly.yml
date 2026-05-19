@@ -1046,21 +1046,21 @@ inject:
   head:
     - <link rel="stylesheet" href="/css/custom.css" media="defer" onload="this.media='all'">
     - <link rel="stylesheet" href="/css/universe.css">
-    - <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/element-ui/2.15.6/theme-chalk/index.min.css">
+    - <link rel="stylesheet" href="/css/lib/element-ui-2.15.6.min.css">
   bottom:
     - <canvas id="universe"></canvas>
     - <script defer src="/js/universe.js"></script>
-    - <script async src="https://cdn.bootcdn.net/ajax/libs/pace/1.2.4/pace.min.js"></script>
-    - <script src="https://cdn.bootcdn.net/ajax/libs/vue/2.6.14/vue.min.js"></script>
-    - <script src="https://cdn.bootcdn.net/ajax/libs/element-ui/2.15.6/index.min.js"></script>
+    - <script async src="/js/lib/pace-1.2.4.min.js"></script>
+    - <script src="/js/lib/vue-2.6.14.min.js"></script>
+    - <script src="/js/lib/element-ui-2.15.6.min.js"></script>
     - <script defer src="/js/notification.js"></script>
     - <script defer src="/js/test-notification.js"></script>
     - <script src="/js/sun_moon.js" async></script>
-    - <script defer src="https://cdn.bootcdn.net/ajax/libs/limonte-sweetalert2/8.19.0/sweetalert2.all.min.js"></script>
+    - <script defer src="/js/lib/sweetalert2-8.19.0.min.js"></script>
     - <script defer src="/js/lunar.js"></script>
     - <script defer src="/js/day.js"></script>
     - <script defer src="/js/randomdoc.js"></script>
-    - <script src="https://cdn.bootcdn.net/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    - <script src="/js/lib/jquery-3.7.1.min.js"></script>
     - <script type="text/javascript" src="/js/rightmenu.js"></script>
     - <script defer src="/js/runtime.js"></script>
 
@@ -1108,7 +1108,7 @@ CDN:
     # fancybox: https://lf6-cdn-tos.bytecdntp.com/cdn/expire-1-M/fancybox/3.5.7/jquery.fancybox.min.js
     # fancybox_css: https://lf3-cdn-tos.bytecdntp.com/cdn/expire-1-M/fancybox/3.5.7/jquery.fancybox.min.css
     # fireworks:
-    fontawesome: https://cdn.bootcdn.net/ajax/libs/font-awesome/6.7.2/css/all.min.css
+    fontawesome: /css/lib/font-awesome-6.7.2-all.min.css
     # gitalk: https://lf6-cdn-tos.bytecdntp.com/cdn/expire-1-M/gitalk/1.7.2/gitalk.min.js
     # gitalk_css: https://lf6-cdn-tos.bytecdntp.com/cdn/expire-1-M/gitalk/1.7.2/gitalk.min.css
     # giscus:
