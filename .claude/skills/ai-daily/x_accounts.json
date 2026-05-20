@@ -1,0 +1,34 @@
+{
+  "official_accounts": [
+    "OpenAI",
+    "AnthropicAI",
+    "GoogleDeepMind",
+    "StanfordHAI",
+    "MIT_CSAIL"
+  ],
+  "researchers": [
+    "geoffreyhinton",
+    "yoshua_bengio",
+    "ilyasut",
+    "jeremyphoward",
+    "demishassabis",
+    "DrJimFan",
+    "karpathy",
+    "timnitGebru",
+    "mustafasuleyman"
+  ],
+  "builders": [
+    "linusekenstam",
+    "mattshumer_",
+    "mckaywrigley",
+    "OfficialLoganK",
+    "simonw",
+    "shl",
+    "skirano",
+    "ammaar"
+  ],
+  "search_queries": [
+    "#MCP OR #ClaudeCode from:AI_devs",
+    "#AI OR #LLM filter:verified min_faves:50"
+  ]
+}
