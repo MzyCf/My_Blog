@@ -15,7 +15,7 @@
     "hexo": "^7.0.0",
     "hexo-butterfly-article-double-row": "^1.0.2",
     "hexo-butterfly-categories-card": "^1.0.0",
-    "hexo-butterfly-extjs": "^1.4.20",
+    "hexo-butterfly-extjs": "^1.5.6",
     "hexo-butterfly-swiper": "^1.0.12",
     "hexo-butterfly-wowjs": "^1.0.5",
     "hexo-deployer-git": "^4.0.0",
